@@ -24,7 +24,6 @@ Route::post('login', [AuthController::class, 'login'])->middleware('guest');
 Route::get('register', [AuthController::class, 'showRegisterForm'])->middleware('guest')->name('register');
 Route::post('register', [AuthController::class, 'register'])->middleware('guest');
 
-// لو المستخدم داخل
 Route::middleware('auth')->group(function () {
     Route::get('/application', [ApplicationController::class, 'create'])->name('application.create');
     Route::post('/application', [ApplicationController::class, 'store'])->name('application.store');
