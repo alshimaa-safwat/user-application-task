@@ -27,7 +27,6 @@ Route::post('register', [AuthController::class, 'register'])->middleware('guest'
 Route::middleware('auth')->group(function () {
     Route::get('/application', [ApplicationController::class, 'create'])->name('application.create');
     Route::post('/application', [ApplicationController::class, 'store'])->name('application.store');
-    Route::get('/application/success', [ApplicationController::class, 'success'])->name('application.success');
 
     Route::post('logout', [AuthController::class, 'logout'])->name('logout');
 });

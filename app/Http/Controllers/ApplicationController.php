@@ -41,9 +41,5 @@ class ApplicationController extends Controller
         ]);
     }
 
-    public function success()
-    {
-        return view('application.success');
-    }
 
 }
